@@ -25,7 +25,7 @@
 
 ```bash
 ./gradlew :composeApp:wasmJsBrowserDevelopmentRun   # Web
-./gradlew :composeApp:desktopRun                     # Desktop
+./gradlew :composeApp:run                            # Desktop
 ```
 
 ## License
